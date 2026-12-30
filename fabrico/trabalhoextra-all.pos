@@ -1,0 +1,29 @@
+### Footprint positions - created on 2026-11-02T23:09:15 ###
+### Printed by KiCad version 10.0.7-rc1
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val             Package                               PosX       PosY       Rot  Side
+AE2       Antenna_Shield  Texas_SWRA117D_2.4GHz_Right       134.3000   -83.8150    0.0000  top
+C1        12pF            C_0402_1005Metric                 146.0750   -91.9100   90.0000  top
+C2        12pF            C_0402_1005Metric                 137.9700   -91.7000   90.0000  top
+C3        0.8pF           C_0402_1005Metric                 124.9700   -91.4900  -90.0000  top
+C4        0.5             C_0402_1005Metric                 132.1300   -91.4300   90.0000  top
+C5        100nF           C_0402_1005Metric                 144.5400   -97.4500    0.0000  top
+C6        4.7uF           C_0603_1608Metric                 139.7250  -102.0900    0.0000  top
+C7        100nF           C_0402_1005Metric                 155.8300   -91.3700    0.0000  top
+C8        100nF           C_0402_1005Metric                 156.3200   -96.7900    0.0000  top
+C9        820pF           C_0402_1005Metric                 124.7350  -102.5100    0.0000  top
+C11       100pF           C_0402_1005Metric                 146.3300   -89.6100    0.0000  top
+C12       100nF           C_0402_1005Metric                 143.4250  -102.0700    0.0000  top
+C13       N.C             C_0402_1005Metric                 143.6700   -89.6000  180.0000  top
+C14       1.0uF           C_0402_1005Metric                 135.9600  -112.9200    0.0000  top
+C15       1.0uF           C_0402_1005Metric                 128.7700  -113.0800    0.0000  top
+C17       12pF            C_0402_1005Metric                 128.8100  -107.7880  -90.0000  top
+C18       12pF            C_0402_1005Metric                 135.7100  -107.7900  -90.0000  top
+J1        Conn_01x02      PinHeader_1x02_P2.54mm_Vertical   161.2600   -94.7000    0.0000  top
+J2        Conn_01x05      PinHeader_1x05_P2.54mm_Vertical   118.1200   -91.4200    0.0000  top
+L1        4.7nH           L_0402_1005Metric                 128.3800   -92.1100    0.0000  top
+U1        NRF52840-QIAA   nRF52840QIAAT                     132.6750   -97.5080    0.0000  top
+X1        32_MHz          Crystal_SMD_2012-2Pin_2.0x1.2mm   142.0700   -91.8800  -90.0000  top
+X2        32.768_kHz      Crystal_SMD_3215-2Pin_3.2x1.5mm   132.9900  -107.6380    0.0000  top
+## End

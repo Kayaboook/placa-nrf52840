@@ -1,0 +1,17 @@
+"Id";"Designador";"Footprint";"Quantidade";"Designação";"Fornecedor e referência";
+1;"AE2";"Texas_SWRA117D_2.4GHz_Right";1;"Antenna_Shield";;;
+2;"C1, C2, C17, C18";"C_0402_1005Metric";4;"12pF";;;
+3;"C3";"C_0402_1005Metric";1;"0.8pF";;;
+4;"C4";"C_0402_1005Metric";1;"0.5";;;
+5;"C5, C7, C8, C12";"C_0402_1005Metric";4;"100nF";;;
+6;"C6";"C_0603_1608Metric";1;"4.7uF";;;
+7;"C9";"C_0402_1005Metric";1;"820pF";;;
+8;"C11";"C_0402_1005Metric";1;"100pF";;;
+9;"C13";"C_0402_1005Metric";1;"N.C";;;
+10;"C14, C15";"C_0402_1005Metric";2;"1.0uF";;;
+11;"J1";"PinHeader_1x02_P2.54mm_Vertical";1;"Conn_01x02";;;
+12;"J2";"PinHeader_1x05_P2.54mm_Vertical";1;"Conn_01x05";;;
+13;"L1";"L_0402_1005Metric";1;"4.7nH";;;
+14;"U1";"nRF52840QIAAT";1;"NRF52840-QIAA";;;
+15;"X1";"Crystal_SMD_2012-2Pin_2.0x1.2mm";1;"32 MHz";;;
+16;"X2";"Crystal_SMD_3215-2Pin_3.2x1.5mm";1;"32.768 kHz";;;
