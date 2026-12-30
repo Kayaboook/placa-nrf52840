@@ -9,3 +9,5 @@ Resumo, por palavras nossas, do exercício opcional do trabalho prático 1 de Si
 - A antena podia ser ignorada. Quem quisesse, podia desenhar uma na própria placa.
 
 O projeto principal do mesmo trabalho era uma [fonte de alimentação de 12 V](https://github.com/Kayaboook/TP1_fonte-_de_alimentacao).
+
+Enunciado original: [enunciado-TP1.pdf](enunciado-TP1.pdf). É da autoria do docente Daniel Belo e está aqui com a sua autorização.
