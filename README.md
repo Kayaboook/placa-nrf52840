@@ -15,7 +15,21 @@ Placa de circuito impresso para o microcontrolador nRF52840, com antena impressa
 | Antena | Impressa na placa |
 | Programação | SWD, conector de 5 pinos (VDD, SWDIO, SWDCLK, RESET, GND) |
 
-O maior desafio foi levar as pistas até aos terminais do microcontrolador e manter o plano de massa contínuo, sem ilhas de cobre isoladas.
+O que era pedido está em [docs/enunciado.md](docs/enunciado.md). Este era o exercício opcional do trabalho, e a antena também era opcional: decidimos fazer os dois.
+
+## Como foi feito
+
+**1. Esquema.** O circuito junta o nRF52840, os condensadores de desacoplamento, os dois cristais, o conector de alimentação e o de programação SWD.
+
+![Esquema elétrico](imagens/esquema.png)
+
+**2. Disposição.** Os condensadores ficaram à volta do microcontrolador e a antena junto ao bordo de cima, com um furo de fixação em cada canto.
+
+**3. Pistas e massa.** Foi a parte mais difícil. Os terminais do microcontrolador estão muito próximos, e foi preciso ajustar pistas e zonas de cobre para não deixar ilhas isoladas e manter o terminal central ligado à massa. Usámos as duas camadas e vias para as ligar.
+
+![Pistas nas duas camadas](imagens/pistas.png)
+
+**4. Fabrico.** Exportámos os Gerbers, a furação com e sem metalização, a lista de materiais e a posição dos componentes.
 
 ## Pastas
 
