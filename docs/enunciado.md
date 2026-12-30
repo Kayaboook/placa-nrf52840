@@ -8,4 +8,4 @@ Resumo, por palavras nossas, do exercício opcional do trabalho prático 1 de Si
 - Resolver a falta de espaço entre os terminais do microcontrolador, com vias de tamanho adequado.
 - A antena podia ser ignorada. Quem quisesse, podia desenhar uma na própria placa.
 
-O projeto principal do mesmo trabalho era uma [fonte de alimentação de 12 V](https://github.com/Kayaboook/GitHub_Fonte_12V_Documentacao).
+O projeto principal do mesmo trabalho era uma [fonte de alimentação de 12 V](https://github.com/Kayaboook/TP1_fonte-_de_alimentacao).
